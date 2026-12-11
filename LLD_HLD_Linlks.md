@@ -1,117 +1,119 @@
 Distributed Microservices PDF Notes:
 ------------------------------------------------------
 One Note link for all topics:
-https://1drv.ms/o/c/6b364628c29feb52/IgBzcmOSqWnNT4P
-LzgwNuAU8ATZcoQ70XhIPig1WezHv2WQ
+https://1drv.ms/o/c/6b364628c29feb52/IgBzcmOSqWnNT4PLzgwNuAU8ATZcoQ70XhIPig1WezHv2WQ
+
 PDF:
 1. RestTemplate:
-https://drive.google.com/file/d/1tFNmDMauszX3K8wcAxBaVAX
-3FidyEfei/view?usp=drive_link
+https://drive.google.com/file/d/1tFNmDMauszX3K8wcAxBaVAX3FidyEfei/view?usp=drive_link
+
 2. RestClient:
-https://drive.google.com/file/d/1a2Yx3g99nXUw1UlvreHcBJj04k
-tMBhcD/view?usp=drive_link
+https://drive.google.com/file/d/1a2Yx3g99nXUw1UlvreHcBJj04ktMBhcD/view?usp=drive_link
+
 3. FeignClient:
-https://drive.google.com/file/d/1xev4wWJ1dceBUi7l77z2KgTx_
-YZDbfg1/view?usp=drive_link
+https://drive.google.com/file/d/1xev4wWJ1dceBUi7l77z2KgTx_YZDbfg1/view?usp=drive_link
+
 4. ServiceDiscovery:
-https://drive.google.com/file/d/11DAZgXFoArZ17xVLhkIxTYQtU
-YAJNnr-/view?usp=drive_link
+https://drive.google.com/file/d/11DAZgXFoArZ17xVLhkIxTYQtUYAJNnr-/view?usp=drive_link
+
 5. Client Side Load Balancer:
-https://drive.google.com/file/d/1uERH11qv6xWBvwHc0BoOJlnn
-89IzWt95/view?usp=drive_link
+https://drive.google.com/file/d/1uERH11qv6xWBvwHc0BoOJlnn89IzWt95/view?usp=drive_link
+
 6. Rate Limiter:
-https://drive.google.com/file/d/1EwfhhSiBNJw87tqvoaseW5ZK
-UKB-YJDx/view?usp=drive_link
+https://drive.google.com/file/d/1EwfhhSiBNJw87tqvoaseW5ZKUKB-YJDx/view?usp=drive_link
+
 7. Bulkhead:
-https://drive.google.com/file/d/1CSXu3bNRsvwhsvIr2EdTkbyP7
-fUHQMt7/view?usp=drive_link
-8. Retry: https://drive.google.com/file/d/1F4e2EwjCfi11-
-q7RdujOqiPgt7oCbO7B/view?usp=drive_link
-9. Circuit Breaker:
-https://drive.google.com/file/d/1ApUVMYBXzsEiW_tCL_ZpfX0I
-GKZQ2IZe/view?usp=drive_link
-10. Api Gateway Part1:
-https://drive.google.com/file/d/1CbIz2ZgwcinR0y69Q7OMRSgWgu-
-b-Ze/view?usp=drive_link
-11. Api Gateway Part2:
-https://drive.google.com/file/d/14bbYUgLn3q5CXVKL90pMYb9
-TbAuu0GKd/view?usp=drive_link
-12. Centralized Configuration:
-https://drive.google.com/file/d/1jyj0NGktH3DEA6dQr2ziAVQk0
-PwaS3S9/view?usp=drive_link
-13. Refresh Scope: https://drive.google.com/file/d/1YbqJjcNWHNtIZ7QaZxgKdHNoty9i-
-1F/view?usp=drive_link
-14. Cloud Bus:
-https://drive.google.com/file/d/1Byww5BZPKMRqwHLgMJnx7_
-CczEHNDcFi/view?usp=drive_link
-15. Distributed Tracing:
-https://drive.google.com/file/d/10ngkU6IzaZ_htyX3g1oSZ2e9Fn
-wRrRJQ/view?usp=drive_link
-16. Distributed Logging Part1:
-https://drive.google.com/file/d/1A9UfCSivJt8MS6opPfxZc3Cvkx
-odXajk/view?usp=drive_link
-17. Distributed Logging Part2:
-https://drive.google.com/file/d/1Np9DxNIssaTBarQuyPjz87e5T
-9-8sVwQ/view?usp=drive_link
-18. Distributed Logging Part3:
-https://drive.google.com/file/d/1KOl9X0M1RfhUEUW5gwOB2M
-93dH0yH89P/view?usp=drive_link
-19. Distributed Logging Part4:
-https://drive.google.com/file/d/1NbsMDboh1pVvYffURP4zy2dO
-3HoFaE9U/view?usp=drive_link
-20. Distributed Scheduler Part1(Leader-Follower):
-https://drive.google.com/file/d/1Uc1VRhyPYeqLSAzuSFIdWBV
-sLwwtLIwp/view?usp=drive_link
-21. Distributed Scheduler Part2 :
-https://drive.google.com/file/d/1skzq6DSH7_
-UCpaJ5gcuJR7aznGNOOkJ/view?usp=drive_link
-22. Distributed Scheduler Part3:
-https://drive.google.com/file/d/1-
-Js_ki_mWgCWyJWzmBP3dVMWy0XUEcF/
-view?usp=drive_link
-23. Distributed Scheduler Part4:
-https://drive.google.com/file/d/1-
-Js_ki_mWgCWyJWzmBP3dVMWy0XUEcF/
-view?usp=drive_link
+https://drive.google.com/file/d/1CSXu3bNRsvwhsvIr2EdTkbyP7fUHQMt7/view?usp=drive_link
+
+8. Retry:
+https://drive.google.com/file/d/1F4e2EwjCfi11-q7RdujOqiPgt7oCbO7B/view?usp=drive_link
+
+10. Circuit Breaker:
+https://drive.google.com/file/d/1ApUVMYBXzsEiW_tCL_ZpfX0IGKZQ2IZe/view?usp=drive_link
+
+11. Api Gateway Part1:
+https://drive.google.com/file/d/1CbIz2ZgwcinR0y69Q7OMRSgWgu-b-Ze/view?usp=drive_link
+
+12. Api Gateway Part2:
+https://drive.google.com/file/d/14bbYUgLn3q5CXVKL90pMYb9TbAuu0GKd/view?usp=drive_link
+
+13. Centralized Configuration:
+https://drive.google.com/file/d/1jyj0NGktH3DEA6dQr2ziAVQk0PwaS3S9/view?usp=drive_link
+
+14. Refresh Scope: https://drive.google.com/file/d/1YbqJjcNWHNtIZ7QaZxgKdHNoty9i-1F/view?usp=drive_link
+
+15. Cloud Bus:
+https://drive.google.com/file/d/1Byww5BZPKMRqwHLgMJnx7_CczEHNDcFi/view?usp=drive_link
+
+16. Distributed Tracing:
+https://drive.google.com/file/d/10ngkU6IzaZ_htyX3g1oSZ2e9FnwRrRJQ/view?usp=drive_link
+
+17. Distributed Logging Part1:
+https://drive.google.com/file/d/1A9UfCSivJt8MS6opPfxZc3CvkxodXajk/view?usp=drive_link
+
+18. Distributed Logging Part2:
+https://drive.google.com/file/d/1Np9DxNIssaTBarQuyPjz87e5T9-8sVwQ/view?usp=drive_link
+
+19. Distributed Logging Part3:
+https://drive.google.com/file/d/1KOl9X0M1RfhUEUW5gwOB2M93dH0yH89P/view?usp=drive_link
+
+20. Distributed Logging Part4:
+https://drive.google.com/file/d/1NbsMDboh1pVvYffURP4zy2dO3HoFaE9U/view?usp=drive_link
+
+21. Distributed Scheduler Part1(Leader-Follower):
+https://drive.google.com/file/d/1Uc1VRhyPYeqLSAzuSFIdWBVsLwwtLIwp/view?usp=drive_link
+
+22. Distributed Scheduler Part2 :
+https://drive.google.com/file/d/1skzq6DSH7_UCpaJ5gcuJR7aznGNOOkJ/view?usp=drive_link
+
+23. Distributed Scheduler Part3:
+https://drive.google.com/file/d/1-Js_ki_mWgCWyJWzmBP3dVMWy0XUEcF/view?usp=drive_link
+
+24. Distributed Scheduler Part4:
+https://drive.google.com/file/d/1-Js_ki_mWgCWyJWzmBP3dVMWy0XUEcF/view?usp=drive_link
+
 Git link: https://gitlab.com/shrayansh8/springbootmicroservices
 
 
 Event Driven Architecture :
 ---------------------------------------
-Git link: https://gitlab.com/shrayansh8/springbootmicroservices/-
-/tree/main/EventDrivenArchitecture?ref_type=heads
+Git link: https://gitlab.com/shrayansh8/springbootmicroservices/-/tree/main/EventDrivenArchitecture?ref_type=heads
+
 One note links for all EDA topics:
-https://1drv.ms/o/c/6b364628c29feb52/IgBMj092rB7WTpdf1fE
-HRa_nAVD4F1ye0GGueBTN_BR-0ew
+https://1drv.ms/o/c/6b364628c29feb52/IgBMj092rB7WTpdf1fEHRa_nAVD4F1ye0GGueBTN_BR-0ew
+
 1. What is EDA:
-https://drive.google.com/file/d/1Q3L1RCfAeXOqp59Th_M5H1H
-CqqWJovdU/view?usp=drive_link
+https://drive.google.com/file/d/1Q3L1RCfAeXOqp59Th_M5H1HCqqWJovdU/view?usp=drive_link
+
 2-6. Kafka Architecture (Part1-Part5):
-https://drive.google.com/file/d/15bfuqS48Xg2a6E3nj5GL2iFZMWRub0JS/view?usp=
-drive_link
+https://drive.google.com/file/d/15bfuqS48Xg2a6E3nj5GL2iFZMWRub0JS/view?usp=drive_link
+
 7. Cluster Setup:
-https://drive.google.com/file/d/1BRZCm3cH1xexHWIZYSiHc75RGwrIaHfL/view?usp
-=drive_link
+https://drive.google.com/file/d/1BRZCm3cH1xexHWIZYSiHc75RGwrIaHfL/view?usp=drive_link
+
 8-9. Producer Internals and Setup:
-https://drive.google.com/file/d/1H7nwMGXFFcvdVOpJ1GJCPS
-Bou9KNODqh/view?usp=drive_link
+https://drive.google.com/file/d/1H7nwMGXFFcvdVOpJ1GJCPSBou9KNODqh/view?usp=drive_link
+
 10. Producer Idempotency:
-https://drive.google.com/file/d/1WYJxIBJlM_e7Xu6rqcn8p7ixKN
-Jk2PjC/view?usp=drive_link
+https://drive.google.com/file/d/1WYJxIBJlM_e7Xu6rqcn8p7ixKNJk2PjC/view?usp=drive_link
+
 11. Consumer Setup (Part-1):
-https://drive.google.com/file/d/1YzUepxvY2NiR7oR8H38iHTE1
-XpUtJ34x/view?usp=drive_link
+https://drive.google.com/file/d/1YzUepxvY2NiR7oR8H38iHTE1XpUtJ34x/view?usp=drive_link
+
 12. Consumer Setup (Part-2):
-https://drive.google.com/file/d/1S8Yx3WDjm3uQ1_s0hWfUPyZl
-7xBAE65T/view?usp=drive_link
+https://drive.google.com/file/d/1S8Yx3WDjm3uQ1_s0hWfUPyZl7xBAE65T/view?usp=drive_link
+
 13. Consumer Exception Handling: WIP
+
 14. Consumer Advanced Configuration: WIP
+
 15. Producer Transaction:
-https://drive.google.com/file/d/1JuYwCd4RKndL8MyTPgpkKZm
-1HpoCUz4k/view?usp=drive_link
+https://drive.google.com/file/d/1JuYwCd4RKndL8MyTPgpkKZm1HpoCUz4k/view?usp=drive_link
+
 16. Consumer Transaction:
-https://drive.google.com/file/d/1QsZ4zi9ZxdpcdlZdDjTolGGSa7
-ynxwqX/view?usp=drive_link
+https://drive.google.com/file/d/1QsZ4zi9ZxdpcdlZdDjTolGGSa7ynxwqX/view?usp=drive_link
+
+
 JUnit5 PDF Notes link:
 ------------------------------
 Git link: https://gitlab.com/shrayansh8/junit5andmockito/-
